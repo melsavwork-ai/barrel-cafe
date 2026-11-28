@@ -637,8 +637,8 @@ const MENU_DATA = {
           "image": "93.jpg"
         },
         {
-          "name": "قیساوا (خرما و تخم‌مرغ)",
-          "description": "",
+          "name": "قیساوا",
+          "description": "خرما و تخم‌مرغ",
           "price": "",
           "image": "94.jpg"
         },
@@ -787,7 +787,7 @@ const MENU_DATA = {
       "icon": "🍟",
       "items": [
         {
-          "name": "بال سوخاری ۱۰ تیکه (وینگز)",
+          "name": "بال سوخاری 10 تیکه (وینگز)",
           "description": "",
           "price": "",
           "image": "116.jpg"
@@ -866,7 +866,7 @@ const MENU_DATA = {
         },
         {
           "name": "لم چاپس",
-          "description": " تکه ششلیک گوسفندی همراه با دورچین",
+          "description": " تکه ششلیک گوسفندی همراه با دورچین 5",
           "price": "",
           "image": "128.jpg"
         },

@@ -111,7 +111,7 @@ function renderMenu() {
       const img = document.createElement('img');
 
       img.src = imageUrl;
-      img.alt = item.name || '';
+      img.alt = '';
       img.decoding = 'async';
 
       if (index < 4) {
@@ -122,14 +122,21 @@ function renderMenu() {
       }
 
       img.onerror = () => {
-        console.error('Image not found:', imageUrl);
+        img.remove();
+
+        const placeholder = document.createElement('span');
+        placeholder.className = 'placeholder-icon';
+        placeholder.textContent = group.icon || '☕';
+
+        imageArea.appendChild(placeholder);
       };
 
       imageArea.appendChild(img);
     } else {
       const placeholder = document.createElement('span');
       placeholder.className = 'placeholder-icon';
-      placeholder.textContent = group.icon;
+      placeholder.textContent = group.icon || '☕';
+
       imageArea.appendChild(placeholder);
     }
 
