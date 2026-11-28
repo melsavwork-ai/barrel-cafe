@@ -56,7 +56,7 @@ function renderMenu() {
     imageArea.className = 'product-image';
     if (item.image && item.image.trim()) {
       const img = document.createElement('img');
-      img.src = item.image;
+      img.src = 'images/' + item.image;
       img.alt = item.name;
       img.loading = 'lazy';
       imageArea.appendChild(img);
