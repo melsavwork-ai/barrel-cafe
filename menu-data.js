@@ -380,13 +380,13 @@ const MENU_DATA = {
           "name": "پاناکوتا",
           "description": "",
           "price": "",
-          "image": "56.jpg"
+          "image": "157.jpg"
         },
         {
           "name": "چاکلت لاوا",
           "description": "",
           "price": "",
-          "image": "57.jpg"
+          "image": "158.jpg"
         }
       ]
     },
@@ -787,8 +787,8 @@ const MENU_DATA = {
       "icon": "🍟",
       "items": [
         {
-          "name": "بال سوخاری 10 تیکه (وینگز)",
-          "description": "",
+          "name": "بال سوخاری 10 تیکه",
+          "description": "وینگز",
           "price": "",
           "image": "116.jpg"
         },
