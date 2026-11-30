@@ -92,7 +92,7 @@ const MENU_DATA = {
           "name": "ماسالا",
           "description": "",
           "price": "",
-          "image": "14.jpg"
+          "image": "43.jpg"
         },
         {
           "name": "شیر عسل و دارچین",
@@ -621,103 +621,109 @@ const MENU_DATA = {
         {
           "name": "نیمرو",
           "description": "",
-          "price": "",
+          "price": "230000",
           "image": "91.jpg"
         },
         {
           "name": "نیمرو برشته",
           "description": "",
-          "price": "",
+          "price": "350000",
           "image": "92.jpg"
         },
         {
           "name": "سوسیس و تخم‌مرغ",
           "description": "",
-          "price": "",
+          "price": "390000",
           "image": "93.jpg"
         },
         {
           "name": "قیساوا",
           "description": "خرما و تخم‌مرغ",
-          "price": "",
+          "price": "380000",
           "image": "94.jpg"
         },
         {
           "name": "نیمرو بیکن",
           "description": "",
-          "price": "",
+          "price": "430000",
           "image": "95.jpg"
         },
         {
           "name": "صبحانه انگلیسی",
           "description": "",
-          "price": "",
+          "price": "650000",
           "image": "96.jpg"
         },
         {
           "name": "صبحانه فرانسوی",
           "description": "",
-          "price": "",
+          "price": "650000",
           "image": "97.jpg"
         },
         {
           "name": "املت اسفناج",
           "description": "",
-          "price": "",
+          "price": "350000",
           "image": "98.jpg"
         },
         {
           "name": "املت شاپوری",
           "description": "",
-          "price": "",
+          "price": "380000",
           "image": "99.jpg"
         },
         {
           "name": "املت سنتی",
           "description": "",
-          "price": "",
+          "price": "280000",
           "image": "100.jpg"
         },
         {
           "name": "املت بیکن",
           "description": "",
-          "price": "",
+          "price": "380000",
           "image": "101.jpg"
         },
         {
           "name": "املت سوسیس",
           "description": "",
-          "price": "",
+          "price": "380000",
           "image": "102.jpg"
         },
         {
           "name": "بشقاب رژیمی",
           "description": "سبزیجات، سیب‌زمینی تنوری، تخم‌مرغ آبپز، همراه با دورچین",
-          "price": "",
+          "price": "550000",
           "image": "103.jpg"
         },
         {
           "name": "بشقاب فیله رژیمی",
           "description": "فیله مرغ گریل، سیب‌زمینی تنوری، تخم‌مرغ آبپز، همراه با دورچین",
-          "price": "",
+          "price": "930000",
           "image": "104.jpg"
         },
         {
-          "name": "عدسی و لوبیا",
+          "name": "عدسی",
           "description": "",
-          "price": "",
+          "price": "280000",
           "image": "105.jpg"
+        },
+        {
+          "name": "لوبیا",
+          "description": "",
+          "price": "280000",
+          "image": "159.jpg"
         },
         {
           "name": "حلیم",
           "description": "",
-          "price": "",
+          "price": "350000",
           "image": "106.jpg"
         },
         {
           "name": "صبحانه سرد",
           "description": " بشقاب پنیر و گردو، کره، عسل، مربا و خام",
-          "price": "",
+          "price": "480000",
           "image": "107.jpg"
         }
       ]
@@ -729,31 +735,31 @@ const MENU_DATA = {
         {
           "name": "خوراک رست بیف",
           "description": "گوشت رست بیف، سیب‌زمینی تنوری، سس قارچ",
-          "price": "",
+          "price": "890000",
           "image": "108.jpg"
         },
         {
           "name": "خوراک چوریتسو",
           "description": "چوریتسو، ژامبون، نیمرو، سس قارچ",
-          "price": "",
+          "price": "850000",
           "image": "109.jpg"
         },
         {
           "name": "خوراک مرغ",
           "description": "سینه مرغ گریل، سس سبزیجات، نیمرو",
-          "price": "",
+          "price": "890000",
           "image": "110.jpg"
         },
         {
           "name": "خوراک باربیکیو",
           "description": "سیب‌زمینی تنوری، هات‌داگ باربیکیو، سس قارچ",
-          "price": "",
+          "price": "890000",
           "image": "111.jpg"
         },
         {
           "name": "املت سفید ویژه",
           "description": "هات‌داگ، پپرونی، خامه، پنیر خامه‌ای، تخم‌مرغ",
-          "price": "",
+          "price": "680000",
           "image": "112.jpg"
         }
       ]
