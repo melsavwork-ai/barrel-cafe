@@ -937,39 +937,51 @@ const MENU_DATA = {
       "icon": "🍔",
       "items": [
         {
+          "name": "برگر مخصوص بارل",
+          "description": "",
+          "price": "1600000",
+          "image": "162.jpg"
+        },
+        {
           "name": "ماشروم برگر",
           "description": "",
-          "price": "",
+          "price": "1150000",
           "image": "137.jpg"
+        },
+        {
+          "name": "برگر فرانسوی",
+          "description": "",
+          "price": "1100000",
+          "image": "163.jpg"
         },
         {
           "name": "چیزبرگر",
           "description": "",
-          "price": "",
+          "price": "980000",
           "image": "138.jpg"
         },
         {
           "name": "کلاسیک برگر",
           "description": "",
-          "price": "",
+          "price": "850000",
           "image": "139.jpg"
         },
         {
           "name": "هالومی برگر",
           "description": "",
-          "price": "",
+          "price": "950000",
           "image": "140.jpg"
         },
         {
           "name": "چیکن برگر",
           "description": "۲۰۰ گرم سینه مرغ گریل‌شده",
-          "price": "",
+          "price": "750000",
           "image": "141.jpg"
         },
         {
           "name": "دبل برگر",
           "description": "",
-          "price": "",
+          "price": "1450000",
           "image": "142.jpg"
         }
       ]
@@ -981,32 +993,38 @@ const MENU_DATA = {
         {
           "name": "هات‌داگ",
           "description": "",
-          "price": "",
+          "price": "630000",
           "image": "143.jpg"
         },
         {
           "name": "ساندویچ فیله",
           "description": "",
-          "price": "",
+          "price": "880000",
           "image": "144.jpg"
         },
         {
           "name": "ژامبون تنوری",
           "description": "",
-          "price": "",
+          "price": "800000",
           "image": "145.jpg"
         },
         {
           "name": "ساندویچ زبان",
           "description": "",
-          "price": "",
+          "price": "1260000",
           "image": "146.jpg"
         },
         {
-          "name": "ساندویچ سوخاری",
+          "name": "ساندویچ رست بیف",
           "description": "",
-          "price": "",
+          "price": "1450000",
           "image": "147.jpg"
+        },
+        {
+          "name": "ساندویچ سرد",
+          "description": "ژیگو با خلال سیب زمینی",
+          "price": "800000",
+          "image": "161.jpg"
         }
       ]
     },
@@ -1021,13 +1039,13 @@ const MENU_DATA = {
           image: "148.jpg"
         },
         {
-          name: "سالاد سزار با رول سوخاری 2 نفره",
+          name: "سالاد سزار با رول سوخاری دو نفره",
           description: "",
           price: "",
           image: "149.jpg"
         },
         {
-          name: "سالاد سزار با رول سوخاری 3 نفره",
+          name: "سالاد سزار با رول سوخاری سه نفره",
           description: "",
           price: "",
           image: "160.jpg"
