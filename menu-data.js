@@ -722,7 +722,7 @@ const MENU_DATA = {
         },
         {
           "name": "صبحانه سرد",
-          "description": " بشقاب پنیر و گردو، کره، عسل، مربا و خام",
+          "description": " بشقاب پنیر و گردو، کره، عسل، مربا و خامه",
           "price": "480000",
           "image": "107.jpg"
         }
@@ -1015,16 +1015,22 @@ const MENU_DATA = {
       icon: "🥗",
       items: [
         {
-          name: "سالاد سزار",
+          name: "سالاد سزار با مرغ گریل دو نفره",
           description: "",
           price: "",
           image: "148.jpg"
         },
         {
-          name: "سالاد فصل",
+          name: "سالاد سزار با رول سوخاری 2 نفره",
           description: "",
           price: "",
           image: "149.jpg"
+        },
+        {
+          name: "سالاد سزار با رول سوخاری 3 نفره",
+          description: "",
+          price: "",
+          image: "160.jpg"
         }
       ]
     },
