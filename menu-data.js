@@ -7,68 +7,104 @@ const MENU_DATA = {
         {
           "name": "اسپرسو سینگل",
           "description": "",
-          "price": "",
+          "price": "180000",
           "image": "1.jpg"
         },
         {
           "name": "اسپرسو دبل",
           "description": "",
-          "price": "",
+          "price": "220000",
           "image": "2.jpg"
+        },
+        {
+          "name": "ترک",
+          "description": "",
+          "price": "380000",
+          "image": "167.jpg"
+        },
+        {
+          "name": "فرانسه",
+          "description": "",
+          "price": "440000",
+          "image": "168.jpg"
+        },
+        {
+          "name": "آیریش کافی",
+          "description": "",
+          "price": "350000",
+          "image": "169.jpg"
         },
         {
           "name": "آمریکانو",
           "description": "",
-          "price": "",
+          "price": "250000",
           "image": "3.jpg"
         },
         {
           "name": "لاته",
           "description": "",
-          "price": "",
+          "price": "330000",
           "image": "4.jpg"
         },
         {
           "name": "کاپوچینو",
           "description": "",
-          "price": "",
+          "price": "330000",
           "image": "5.jpg"
         },
         {
           "name": "موکا",
           "description": "",
-          "price": "",
+          "price": "350000",
           "image": "6.jpg"
         },
         {
           "name": "کارامل ماکیاتو",
           "description": "",
-          "price": "",
+          "price": "350000",
           "image": "7.jpg"
+        },
+        {
+          "name": "اسپرسو ماکیاتو",
+          "description": "",
+          "price": "350000",
+          "image": "166.jpg"
         },
         {
           "name": "فلت وایت",
           "description": "",
-          "price": "",
+          "price": "330000",
           "image": "8.jpg"
         },
         {
           "name": "آفوگاتو",
           "description": "",
-          "price": "",
+          "price": "330000",
           "image": "9.jpg"
+        },
+        {
+          "name": "موکاچینو",
+          "description": "",
+          "price": "350000",
+          "image": "165.jpg"
         },
         {
           "name": "آیس آمریکانو",
           "description": "",
-          "price": "",
+          "price": "280000",
           "image": "10.jpg"
         },
         {
           "name": "آیس لاته",
           "description": "",
-          "price": "",
+          "price": "380000",
           "image": "11.jpg"
+        },
+        {
+          "name": "آیس موکا",
+          "description": "",
+          "price": "380000",
+          "image": "164.jpg"
         }
       ]
     },
@@ -79,37 +115,37 @@ const MENU_DATA = {
         {
           "name": "هات چاکلت",
           "description": "",
-          "price": "",
+          "price": "400000",
           "image": "12.jpg"
         },
         {
           "name": "وایت چاکلت",
           "description": "",
-          "price": "",
+          "price": "420000",
           "image": "13.jpg"
         },
         {
           "name": "ماسالا",
           "description": "",
-          "price": "",
+          "price": "380000",
           "image": "43.jpg"
         },
         {
-          "name": "شیر عسل و دارچین",
+          "name": "کرک",
           "description": "",
-          "price": "",
+          "price": "380000",
           "image": "15.jpg"
         },
         {
-          "name": "شیر زعفران",
+          "name": "نسکافه",
           "description": "",
-          "price": "",
+          "price": "300000",
           "image": "16.jpg"
         },
         {
-          "name": "قهوه ترک",
+          "name": "شیرکاکائو",
           "description": "",
-          "price": "",
+          "price": "300000",
           "image": "17.jpg"
         }
       ]
@@ -121,51 +157,71 @@ const MENU_DATA = {
         {
           "name": "شیک شکلات",
           "description": "",
-          "price": "",
+          "price": "400000",
           "image": "18.jpg"
         },
         {
           "name": "شیک نوتلا",
           "description": "",
-          "price": "",
+          "price": "480000",
           "image": "19.jpg"
         },
         {
           "name": "شیک وانیل",
           "description": "",
-          "price": "",
+          "price": "450000",
           "image": "20.jpg"
         },
         {
           "name": "شیک توت‌فرنگی",
           "description": "",
-          "price": "",
+          "price": "450000",
           "image": "21.jpg"
         },
         {
-          "name": "شیک اورئو",
+          "name": "شیک کیتکت",
           "description": "",
-          "price": "",
+          "price": "480000",
           "image": "22.jpg"
         },
         {
           "name": "شیک بادام‌زمینی",
           "description": "",
-          "price": "",
+          "price": "480000",
           "image": "23.jpg"
         },
         {
-          "name": "شیک کارامل",
+          "name": "شیک بیسکوییت",
           "description": "",
-          "price": "",
+          "price": "440000",
           "image": "24.jpg"
         },
         {
-          "name": "شیک پسته",
+          "name": "شیک موز",
           "description": "",
-          "price": "",
+          "price": "450000",
           "image": "25.jpg"
+        },
+        {
+          "name": "شیک موز شکلات",
+          "description": "",
+          "price": "440000",
+          "image": "170.jpg"
+        },
+        {
+          "name": "شیک آناناس",
+          "description": "",
+          "price": "480000",
+          "image": "171.jpg"
+        },
+        {
+          "name": "شیک فیتنس",
+          "description": "",
+          "price": "450000",
+          "image": "172.jpg"
         }
+
+
       ]
     },
     {
@@ -175,91 +231,121 @@ const MENU_DATA = {
         {
           "name": "اسموتی توت‌فرنگی",
           "description": "",
-          "price": "",
+          "price": "600000",
           "image": "26.jpg"
         },
         {
           "name": "اسموتی انبه",
           "description": "",
-          "price": "",
+          "price": "600000",
           "image": "27.jpg"
         },
         {
-          "name": "اسموتی موز و بادام",
+          "name": "اسموتی استوایی",
           "description": "",
-          "price": "",
+          "price": "600000",
           "image": "29.jpg"
         },
         {
-          "name": "اسموتی بری میکس",
+          "name": "اسموتی بلوبری",
           "description": "",
-          "price": "",
+          "price": "650000",
           "image": "30.jpg"
         },
         {
-          "name": "اسموتی آناناس و نارگیل",
+          "name": "اسموتی میکس ترش",
           "description": "",
-          "price": "",
+          "price": "550000",
           "image": "31.jpg"
         },
         {
-          "name": "اسموتی انبه و پشن‌فروت",
+          "name": "اسموتی انار",
           "description": "",
           "price": "",
           "image": "32.jpg"
+        },
+        {
+          "name": "اسموتی تمشک",
+          "description": "",
+          "price": "500000",
+          "image": "173.jpg"
+        },
+        {
+          "name": "لیموناد",
+          "description": "",
+          "price": "380000",
+          "image": "174.jpg"
+        },
+        {
+          "name": "رد لیموناد",
+          "description": "",
+          "price": "400000",
+          "image": "175.jpg"
+        },
+        {
+          "name": "موهیتو",
+          "description": "",
+          "price": "380000",
+          "image": "176.jpg"
+        },
+        {
+          "name": "رد موهیتو",
+          "description": "",
+          "price": "400000",
+          "image": "177.jpg"
         }
       ]
     },
     {
-      "name": "موهیتو و لیموناد",
+      "name": "آبمیوه های طبیعی",
       "icon": "🍋",
       "items": [
         {
-          "name": "موهیتو کلاسیک",
+          "name": "آب پرتغال",
           "description": "",
-          "price": "",
+          "price": "300000",
           "image": "33.jpg"
         },
         {
-          "name": "موهیتو توت‌فرنگی",
+          "name": "آب سیب",
           "description": "",
-          "price": "",
+          "price": "230000",
           "image": "34.jpg"
         },
         {
-          "name": "موهیتو انبه",
+          "name": "آب کرفس",
           "description": "",
-          "price": "",
+          "price": "220000",
           "image": "35.jpg"
         },
         {
-          "name": "موهیتو بلوبری",
+          "name": "آب هویج",
           "description": "",
-          "price": "",
+          "price": "220000",
           "image": "36.jpg"
         },
         {
-          "name": "لیموناد کلاسیک",
+          "name": "آب انار",
           "description": "",
-          "price": "",
+          "price": "350000",
           "image": "37.jpg"
         },
         {
-          "name": "لیموناد توت‌فرنگی",
+          "name": "آب زرشک",
           "description": "",
-          "price": "",
+          "price": "350000",
           "image": "38.jpg"
         },
         {
-          "name": "لیموناد نعنا",
+          "name": "آب هندوانه",
           "description": "",
-          "price": "",
+          "price": "260000",
           "image": "39.jpg"
         },
         {
-          "name": "لیموناد پشن‌فروت",
+          "name": "اب طالبی",
           "description": "",
-          "price": "",
+          "price": "280000",
           "image": "40.jpg"
         }
       ]
@@ -269,63 +355,45 @@ const MENU_DATA = {
       "icon": "🫖",
       "items": [
         {
-          "name": "چای سیاه ایرانی",
+          "name": "چای سیاه",
           "description": "",
-          "price": "",
+          "price": "100000",
           "image": "41.jpg"
         },
         {
           "name": "چای سبز",
           "description": "",
-          "price": "",
+          "price": "100000",
           "image": "42.jpg"
         },
         {
-          "name": "چای ماسالا",
+          "name": "چای زعفران",
           "description": "",
-          "price": "",
+          "price": "150000",
           "image": "43.jpg"
         },
         {
-          "name": "دمنوش گل گاوزبان",
+          "name": "دمنوش کوهی",
           "description": "",
-          "price": "",
-          "image": "44.jpg"
-        },
-        {
-          "name": "دمنوش بابونه",
-          "description": "",
-          "price": "",
-          "image": "45.jpg"
-        },
-        {
-          "name": "دمنوش به‌لیمو",
-          "description": "",
-          "price": "",
-          "image": "46.jpg"
-        },
-        {
-          "name": "دمنوش نعناع",
-          "description": "",
-          "price": "",
+          "price": "250000",
           "image": "47.jpg"
         },
         {
-          "name": "دمنوش دارچین و زنجبیل",
+          "name": "دمنوش هفت گیاه",
           "description": "",
-          "price": "",
+          "price": "250000",
           "image": "48.jpg"
         },
         {
           "name": "دمنوش آرامش",
           "description": "",
-          "price": "",
+          "price": "250000",
           "image": "49.jpg"
         },
         {
-          "name": "چای ترش",
+          "name": "دمنوش میوه ای",
           "description": "",
-          "price": "",
+          "price": "280000",
           "image": "50.jpg"
         }
       ]
@@ -335,100 +403,58 @@ const MENU_DATA = {
       "icon": "🍰",
       "items": [
         {
-          "name": "کیک شکلاتی",
+          "name": "کیک نوتلا",
           "description": "",
-          "price": "",
+          "price": "350000",
           "image": "51.jpg"
         },
         {
-          "name": "ردولوت",
+          "name": "کیک لوتوس",
           "description": "",
-          "price": "",
+          "price": "400000",
           "image": "52.jpg"
         },
         {
-          "name": "چیزکیک نیویورکی",
+          "name": "کیک گردو",
           "description": "",
-          "price": "",
+          "price": "350000",
           "image": "53.jpg"
-        },
-        {
-          "name": "تیرامیسو",
-          "description": "",
-          "price": "",
-          "image": "54.jpg"
-        },
-        {
-          "name": "براونی شکلاتی",
-          "description": "",
-          "price": "",
-          "image": "55.jpg"
         },
         {
           "name": "کیک هویج",
           "description": "",
-          "price": "",
+          "price": "300000",
+          "image": "54.jpg"
+        },
+        {
+          "name": "کوکی رژیمی",
+          "description": "",
+          "price": "220000",
+          "image": "55.jpg"
+        },
+        {
+          "name": "باقلوا شکلاتی",
+          "description": "",
+          "price": "350000",
           "image": "56.jpg"
         },
         {
-          "name": "کرم بروله",
+          "name": "باقلوا خامه ای",
           "description": "",
-          "price": "",
+          "price": "400000",
           "image": "57.jpg"
         },
         {
-          "name": "پاناکوتا",
+          "name": "باقلوا شیر عسل ",
           "description": "",
-          "price": "",
+          "price": "500000",
           "image": "157.jpg"
         },
         {
-          "name": "چاکلت لاوا",
+          "name": "وافل",
           "description": "",
-          "price": "",
+          "price": "400000",
           "image": "158.jpg"
-        }
-      ]
-    },
-    {
-      "name": "وافل",
-      "icon": "🧇",
-      "items": [
-        {
-          "name": "وافل شکلات و موز",
-          "description": "",
-          "price": "",
-          "image": "58.jpg"
-        },
-        {
-          "name": "وافل نوتلا و توت‌فرنگی",
-          "description": "",
-          "price": "",
-          "image": "59.jpg"
-        },
-        {
-          "name": "وافل بستنی",
-          "description": "",
-          "price": "",
-          "image": "60.jpg"
-        },
-        {
-          "name": "وافل کارامل و گردو",
-          "description": "",
-          "price": "",
-          "image": "61.jpg"
-        },
-        {
-          "name": "وافل میوه‌های فصل",
-          "description": "",
-          "price": "",
-          "image": "62.jpg"
-        },
-        {
-          "name": "وافل مخصوص بارل",
-          "description": "",
-          "price": "",
-          "image": "63.jpg"
         }
       ]
     },
@@ -437,40 +463,22 @@ const MENU_DATA = {
       "icon": "🍧",
       "items": [
         {
-          "name": "بینگسو انبه",
+          "name": "بینگسو موز",
           "description": "",
-          "price": "",
-          "image": "64.jpg"
-        },
-        {
-          "name": "بینگسو توت‌فرنگی",
-          "description": "",
-          "price": "",
+          "price": "450000",
           "image": "65.jpg"
         },
         {
           "name": "بینگسو شکلات",
           "description": "",
-          "price": "",
+          "price": "400000",
           "image": "66.jpg"
-        },
-        {
-          "name": "بینگسو اورئو",
-          "description": "",
-          "price": "",
-          "image": "67.jpg"
         },
         {
           "name": "بینگسو پسته",
           "description": "",
-          "price": "",
+          "price": "480000",
           "image": "68.jpg"
-        },
-        {
-          "name": "بینگسو میکس میوه",
-          "description": "",
-          "price": "",
-          "image": "69.jpg"
         }
       ]
     },
@@ -481,39 +489,33 @@ const MENU_DATA = {
         {
           "name": "بستنی تایلندی شکلات",
           "description": "",
-          "price": "",
+          "price": "400000",
           "image": "70.jpg"
         },
         {
           "name": "بستنی تایلندی توت‌فرنگی",
           "description": "",
-          "price": "",
+          "price": "450000",
           "image": "71.jpg"
         },
         {
           "name": "بستنی تایلندی اورئو",
           "description": "",
-          "price": "",
+          "price": "400000",
           "image": "72.jpg"
         },
         {
           "name": "بستنی تایلندی موز و نوتلا",
           "description": "",
-          "price": "",
+          "price": "400000",
           "image": "73.jpg"
         },
         {
           "name": "بستنی تایلندی پسته",
           "description": "",
-          "price": "",
+          "price": "400000",
           "image": "74.jpg"
         },
-        {
-          "name": "بستنی تایلندی مخصوص بارل",
-          "description": "",
-          "price": "",
-          "image": "75.jpg"
-        }
       ]
     },
     {
@@ -769,23 +771,29 @@ const MENU_DATA = {
       "icon": "🍢",
       "items": [
         {
-          "name": "تاوا کباب مخصوص بارل",
-          "description": "(۳۵۰ گرم کوبیده گوسفندی، گوجه کباب، نان مخصوص)",
-          "price": "",
+          "name": "تاوا کباب ",
+          "description": "(۳۵۰گرم کوبیده گوسفندی، گوجه کباب، نان مخصوص)",
+          "price": "930000",
           "image": "113.jpg"
         },
         {
-          "name": "جوجه مخصوص",
+          "name": "خوراک کوبیده دو سیخ",
           "description": "",
-          "price": "",
+          "price": "1280000",
           "image": "114.jpg"
         },
         {
-          "name": "کوبیده با نان مخصوص",
+          "name": "خوراک کوبیده تک سیخ",
           "description": "",
-          "price": "",
+          "price": "780000",
           "image": "115.jpg"
-        }
+        },
+        {
+          "name": "خوراک جوجه",
+          "description": "",
+          "price": "980000",
+          "image": "178.jpg"
+        },
       ]
     },
     {
@@ -794,63 +802,57 @@ const MENU_DATA = {
       "items": [
         {
           "name": "بال سوخاری 10 تیکه",
-          "description": "وینگز",
-          "price": "",
+          "description": "بوفالو وینگز",
+          "price": "660000",
           "image": "116.jpg"
         },
         {
           "name": "بشقاب مزه",
           "description": "",
-          "price": "",
+          "price": "500000",
           "image": "117.jpg"
         },
         {
-          "name": "سیب‌زمینی ساده",
+          "name": "سیب‌زمینی ساده تک نفره",
           "description": "",
-          "price": "",
+          "price": "460000",
           "image": "118.jpg"
         },
         {
-          "name": "سیب‌زمینی با سس دیپ",
+          "name": "سیب‌زمینی ساده دو نفره",
           "description": "",
-          "price": "",
-          "image": "119.jpg"
-        },
-        {
-          "name": "سیب‌زمینی با سس قارچ",
-          "description": "",
-          "price": "",
-          "image": "120.jpg"
-        },
-        {
-          "name": "سیب‌زمینی با سس چدار",
-          "description": "",
-          "price": "",
-          "image": "121.jpg"
+          "price": "680000",
+          "image": "118.jpg"
         },
         {
           "name": "سیب‌زمینی با بیکن",
           "description": "",
-          "price": "",
+          "price": "690000",
           "image": "122.jpg"
         },
         {
           "name": "سیب‌زمینی با رول سوخاری",
           "description": "",
-          "price": "",
+          "price": "690000",
           "image": "123.jpg"
         },
         {
           "name": "سیب‌زمینی با هات‌داگ",
           "description": "",
-          "price": "",
+          "price": "680000",
           "image": "124.jpg"
         },
         {
-          "name": "سیب‌زمینی با قارچ و پنیر ویژه",
+          "name": "سیب‌زمینی با قارچ و پنیر",
           "description": "",
-          "price": "",
+          "price": "730000",
           "image": "125.jpg"
+        },
+        {
+          "name": "سس اضافه",
+          "description": "دیپ,چدار,قارچ",
+          "price": "180000",
+          "image": ".jpg"
         }
       ]
     },
@@ -861,37 +863,25 @@ const MENU_DATA = {
         {
           "name": "بشقاب فیله مخصوص با دورچین",
           "description": "",
-          "price": "",
+          "price": "1250000",
           "image": "126.jpg"
         },
         {
-          "name": "بشقاب سبزیجات",
-          "description": "",
-          "price": "",
-          "image": "127.jpg"
-        },
-        {
           "name": "لم چاپس",
-          "description": " تکه ششلیک گوسفندی همراه با دورچین 5",
-          "price": "",
+          "description": " تکه ششلیک گوسفندی همراه با سیب زمینی دورچین 3",
+          "price": "2100000",
           "image": "128.jpg"
         },
         {
           "name": "هانتراکت",
           "description": "۲۸۰ گرم فیله گوساله با سس مخصوص و دورچین",
-          "price": "",
+          "price": "2600000",
           "image": "129.jpg"
-        },
-        {
-          "name": "استیک مینیون",
-          "description": "۳۰۰ گرم مغز راسته گوساله همراه با دورچین",
-          "price": "",
-          "image": "130.jpg"
         },
         {
           "name": "استیک مرغ",
           "description": "سینه کامل مرغ همراه با دورچین",
-          "price": "",
+          "price": "1350000",
           "image": "131.jpg"
         }
       ]
@@ -901,35 +891,20 @@ const MENU_DATA = {
       "icon": "🍝",
       "items": [
         {
-          "name": "پاستا آلفردو",
+          "name": "پاستا آلفردو مرغ",
           "description": "",
-          "price": "",
+          "price": "850000",
           "image": "132.jpg"
         },
         {
-          "name": "پاستا پنه مرغ",
+          "name": "پاستا آلفردو گوشت",
           "description": "",
-          "price": "",
+          "price": "990000",
           "image": "133.jpg"
         },
-        {
-          "name": "پاستا پنه گوشت",
-          "description": "",
-          "price": "",
-          "image": "134.jpg"
-        },
-        {
-          "name": "بیف استراگانف",
-          "description": "",
-          "price": "",
-          "image": "135.jpg"
-        },
-        {
-          "name": "چیکن استراگانف",
-          "description": "",
-          "price": "",
-          "image": "136.jpg"
-        }
+
+
+
       ]
     },
     {
@@ -1033,21 +1008,21 @@ const MENU_DATA = {
       icon: "🥗",
       items: [
         {
-          name: "سالاد سزار با مرغ گریل دو نفره",
+          name: "سالاد سزار با مرغ گریل",
           description: "",
-          price: "",
+          price: "1100000",
           image: "148.jpg"
         },
         {
-          name: "سالاد سزار با رول سوخاری دو نفره",
+          name: "سالاد سزار با 2 رول سوخاری ",
           description: "",
-          price: "",
+          price: "1050000",
           image: "149.jpg"
         },
         {
-          name: "سالاد سزار با رول سوخاری سه نفره",
+          name: "سالاد سزار با 3 رول سوخاری ",
           description: "",
-          price: "",
+          price: "1250000",
           image: "160.jpg"
         }
       ]
@@ -1057,45 +1032,51 @@ const MENU_DATA = {
       "icon": "🍕",
       "items": [
         {
-          "name": "پیتزا آلفردو",
+          "name": "پیتزا آلفردو 2 نفره",
           "description": "",
-          "price": "",
+          "price": "1200000",
           "image": "150.jpg"
         },
         {
-          "name": "پیتزا سیر و استیک",
+          "name": "پیتزا سیر و استیک 2 نفره",
           "description": "",
-          "price": "",
+          "price": "1900000",
           "image": "151.jpg"
         },
         {
-          "name": "پیتزا رست بیف",
+          "name": "پیتزا رست بیف 2 نفره",
           "description": "",
-          "price": "",
+          "price": "1800000",
           "image": "152.jpg"
         },
         {
-          "name": "پیتزا پپرونی",
+          "name": "پیتزا پپرونی 2 نفره",
           "description": "",
-          "price": "",
+          "price": "1100000",
           "image": "153.jpg"
         },
         {
-          "name": "پیتزا مارگاریتا",
+          "name": "پیتزا مارگاریتا 2 نفره",
           "description": "",
-          "price": "",
+          "price": "1100000",
           "image": "154.jpg"
         },
         {
-          "name": "نان سیر",
+          "name": "پیتزا سزار 2 نفره",
           "description": "",
-          "price": "",
+          "price": "1290000",
+          "image": "179.jpg"
+        },
+        {
+          "name": "پیتزا گوشت و قارچ 2 نفره",
+          "description": "",
+          "price": "1700000",
           "image": "155.jpg"
         },
         {
-          "name": "پیتزا زبان",
+          "name": "پیتزا زبان مخصوص بارل 2 نفره",
           "description": "",
-          "price": "",
+          "price": "1750000",
           "image": "156.jpg"
         }
       ]
