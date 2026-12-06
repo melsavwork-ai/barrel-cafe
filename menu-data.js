@@ -525,91 +525,91 @@ const MENU_DATA = {
         {
           "name": "دو سیب",
           "description": "",
-          "price": "",
+          "price": "350000",
           "image": "76.jpg"
         },
         {
           "name": "دو سیب نعنا",
           "description": "",
-          "price": "",
+          "price": "350000",
           "image": "77.jpg"
         },
         {
           "name": "دو سیب آلبالو",
           "description": "",
-          "price": "",
+          "price": "350000",
           "image": "78.jpg"
         },
         {
           "name": "پرتقال نعنا",
           "description": "",
-          "price": "",
+          "price": "350000",
           "image": "79.jpg"
         },
         {
           "name": "پرتقال خامه",
           "description": "",
-          "price": "",
+          "price": "350000",
           "image": "80.jpg"
         },
         {
           "name": "آدامس دارچین",
           "description": "",
-          "price": "",
+          "price": "350000",
           "image": "81.jpg"
         },
         {
           "name": "لیمو نعنا",
           "description": "",
-          "price": "",
+          "price": "350000",
           "image": "82.jpg"
         },
         {
           "name": "لاو",
           "description": "",
-          "price": "",
+          "price": "350000",
           "image": "83.jpg"
         },
         {
           "name": "مسکو",
           "description": "",
-          "price": "",
+          "price": "350000",
           "image": "84.jpg"
         },
         {
           "name": "شیخ مانی",
           "description": "",
-          "price": "",
+          "price": "350000",
           "image": "85.jpg"
         },
         {
           "name": "دژاوو",
           "description": "",
-          "price": "",
+          "price": "350000",
           "image": "86.jpg"
         },
         {
           "name": "هندوانه یخ",
           "description": "",
-          "price": "",
+          "price": "350000",
           "image": "87.jpg"
         },
         {
           "name": "تمشک بستنی",
           "description": "",
-          "price": "",
+          "price": "350000",
           "image": "88.jpg"
         },
         {
           "name": "ازمیر",
           "description": "",
-          "price": "",
+          "price": "350000",
           "image": "89.jpg"
         },
         {
           "name": "جوکر",
           "description": "",
-          "price": "",
+          "price": "350000",
           "image": "90.jpg"
         }
       ]
