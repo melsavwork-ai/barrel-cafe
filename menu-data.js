@@ -128,7 +128,7 @@ const MENU_DATA = {
           "name": "ماسالا",
           "description": "",
           "price": "380000",
-          "image": "43.jpg"
+          "image": "180.jpg"
         },
         {
           "name": "کرک",
