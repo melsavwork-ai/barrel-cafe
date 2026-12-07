@@ -261,7 +261,7 @@ const MENU_DATA = {
         {
           "name": "اسموتی انار",
           "description": "",
-          "price": "",
+          "price": "450000",
           "image": "32.jpg"
         },
         {
