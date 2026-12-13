@@ -1068,7 +1068,7 @@ const MENU_DATA = {
           "image": "179.jpg"
         },
         {
-          "name": "پیتزا گوشت و قارچ 2 نفره",
+          "name": "پیتزا یونانی 2 نفره",
           "description": "",
           "price": "1700000",
           "image": "155.jpg"
